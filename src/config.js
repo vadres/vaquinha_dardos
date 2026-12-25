@@ -25,7 +25,7 @@ export function carregarConfig() {
       .split(',')
       .map((s) => s.trim())
       .filter(Boolean),
-    metaCentavos: inteiroPositivo('META_CENTAVOS', 49999),
+    metaCentavos: inteiroPositivo('META_CENTAVOS', 20000),
     maxContribuicaoCentavos: inteiroPositivo('MAX_CONTRIBUICAO_CENTAVOS', 50000),
     rateLimitPorMinuto: inteiroPositivo('RATE_LIMIT_POR_MINUTO', 10),
     // Ligue só atrás de um túnel/proxy confiável (cloudflared, ngrok): faz o
