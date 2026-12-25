@@ -6,7 +6,7 @@ contribuições declaradas por comprovante — o comprovante é lido no próprio
 navegador (OCR) e **nunca** sai do dispositivo do participante.
 
 Vaquinha configurada neste repositório: **jogo de dardos + proteção de parede em
-EVA**, meta de **R$ 499,99**.
+EVA**, meta de **R$ 200,00**.
 
 > **Atenção:** não há conferência bancária. Os valores exibidos são
 > contribuições *declaradas*, não pagamentos verificados. O projeto assume
@@ -59,7 +59,7 @@ Edite o `.env`. `PIX_CHAVE`, `PIX_NOME` e `PIX_CIDADE` são obrigatórios.
 | `TITULO` | — | Nome do produto |
 | `DESCRICAO` | — | Descrição curta |
 | `IMAGENS` | — | Caminhos em `public/`, separados por vírgula |
-| `META_CENTAVOS` | — | Meta em centavos (`49999` = R$ 499,99) |
+| `META_CENTAVOS` | — | Meta em centavos (`20000` = R$ 200,00) |
 | `MAX_CONTRIBUICAO_CENTAVOS` | — | Teto por contribuição |
 | `RATE_LIMIT_POR_MINUTO` | `10` | Limite de requisições por minuto, por IP |
 | `TRUST_PROXY` | `false` | `true` só atrás de túnel/proxy confiável: faz o rate limit contar por IP real |
